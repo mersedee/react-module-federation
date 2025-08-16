@@ -1,0 +1,7 @@
+export default function Button() {
+    return (
+        <button className="px-4 py-2 rounded-lg bg-blue-600 text-white hover:opacity-90">
+            Remote Button
+        </button>
+    );
+}
